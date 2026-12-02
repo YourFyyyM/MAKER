@@ -27,8 +27,13 @@ window.MAKER_DATA = {
       pro: true,
       featured: true,
       accent: '#2358E8',
+      thumb: 'assets/thumbs/svc-logo.jpg',
       desc: 'Aku bantu membuat logo minimal yang rapi untuk organisasi kampus, UMKM, atau usaha kecilmu. Kamu dapat file siap pakai untuk media sosial dan cetak.',
       includes: ['3 konsep logo awal', 'File PNG, JPG, dan PDF', '2x revisi gratis', 'Panduan warna & font singkat'],
+      reviewsList: [
+        { author: 'Dimas P.', rating: 5, text: 'Hasilnya rapi dan cepat. Revisi dilayani dengan sabar.' },
+        { author: 'Salsa N.', rating: 5, text: 'Logo UKM kami jadi lebih profesional. Recommended!' },
+      ],
     },
     {
       id: 'svc-video',
@@ -46,8 +51,12 @@ window.MAKER_DATA = {
       pro: false,
       featured: false,
       accent: '#0D8A5F',
+      thumb: 'assets/thumbs/svc-video.jpg',
       desc: 'Aftermovie acara himpunan, video profil UKM, atau konten Reels/TikTok dengan subtitle rapi dan color grading bersih.',
       includes: ['Durasi hingga 3 menit', 'Subtitle & motion text', 'Musik bebas royalti', 'Format 16:9 dan 9:16'],
+      reviewsList: [
+        { author: 'Bagas W.', rating: 5, text: 'Transisi halus dan audio jernih, cocok buat recap acara kampus.' },
+      ],
     },
     {
       id: 'svc-ppt',
@@ -65,8 +74,12 @@ window.MAKER_DATA = {
       pro: true,
       featured: false,
       accent: '#1E40AF',
+      thumb: 'assets/thumbs/svc-ppt.jpg',
       desc: 'Slide presentasi bersih untuk sidang skripsi, lomba business plan, atau tugas mata kuliah.',
       includes: ['Hingga 15 slide rapi', 'File PPTX & PDF', 'Grafik & tabel disesuaikan', 'Revisi cepat 24 jam'],
+      reviewsList: [
+        { author: 'Putri M.', rating: 5, text: 'Slide pitch deck tim kami lolos final lomba!' },
+      ],
     },
     {
       id: 'svc-web',
@@ -84,8 +97,12 @@ window.MAKER_DATA = {
       pro: true,
       featured: true,
       accent: '#0F1B33',
+      thumb: 'assets/thumbs/svc-web.svg',
       desc: 'Website responsif HTML/CSS/JS siap deploy ke GitHub Pages atau Vercel untuk seminar nasional dan pendaftaran peserta.',
       includes: ['Desain responsif mobile & desktop', 'Form pendaftaran peserta', 'Kode sumber bersih', 'Panduan deploy gratis'],
+      reviewsList: [
+        { author: 'Nadia K.', rating: 5, text: 'Kode bersih, ringan, dan langsung jalan di GitHub Pages.' },
+      ],
     },
     {
       id: 'svc-poster',
@@ -103,8 +120,12 @@ window.MAKER_DATA = {
       pro: true,
       featured: false,
       accent: '#2358E8',
+      thumb: 'assets/thumbs/svc-poster.jpg',
       desc: 'Poster seminar, webinar, atau open recruitment dengan hierarki teks yang jelas untuk feed Instagram dan cetak A3.',
       includes: ['Ukuran IG Feed & Story', 'File JPG resolusi tinggi', 'File siap cetak A3'],
+      reviewsList: [
+        { author: 'Salsa N.', rating: 5, text: 'Selesai dalam sehari dan langsung siap cetak.' },
+      ],
     },
     {
       id: 'svc-feed',
@@ -122,8 +143,12 @@ window.MAKER_DATA = {
       pro: true,
       featured: false,
       accent: '#1D4ED8',
+      thumb: 'assets/thumbs/svc-feed.jpg',
       desc: 'Paket template Canva/Figma yang konsisten untuk akun Instagram organisasi atau usaha mahasiswa.',
       includes: ['9 template feed siap edit', '3 template story', 'Panduan pemakaian warna'],
+      reviewsList: [
+        { author: 'Dimas P.', rating: 5, text: 'Feed UKM kami jadi rapi dan seragam.' },
+      ],
     },
     {
       id: 'svc-prog',
@@ -141,8 +166,12 @@ window.MAKER_DATA = {
       pro: false,
       featured: false,
       accent: '#0D8A5F',
+      thumb: 'assets/thumbs/svc-prog.jpg',
       desc: 'Bantu rapikan data riset, olah CSV/Excel otomatis, atau buat script Python sederhana untuk tugas akhir.',
       includes: ['Script bersih & terdokumentasi', 'Contoh data uji', 'Penjelasan cara jalan'],
+      reviewsList: [
+        { author: 'Bagas W.', rating: 5, text: 'Olah 5.000 baris CSV jadi hitungan detik.' },
+      ],
     },
     {
       id: 'svc-write',
@@ -160,15 +189,19 @@ window.MAKER_DATA = {
       pro: false,
       featured: false,
       accent: '#B45309',
+      thumb: 'assets/thumbs/svc-write.svg',
       desc: 'Penyuntingan EYD/KBBI untuk artikel, proposal PKM, atau penulisan copy website yang ringkas dan jelas.',
       includes: ['Cek tata bahasa & alur', 'Catatan perbaikan', 'Maksimal 2.000 kata'],
+      reviewsList: [
+        { author: 'Rina A.', rating: 5, text: 'Proposal PKM kami jauh lebih enak dibaca.' },
+      ],
     },
   ],
 
   buyerOrders: [
-    { id: '#MK-20418', title: 'Desain Logo & Identitas Brand', seller: 'Rina Ayu', status: 'Dikerjakan', chip: 'brand', total: 255000, serviceId: 'svc-logo' },
-    { id: '#MK-20411', title: 'Edit Video Kegiatan Kampus', seller: 'Dimas Pratama', status: 'Perlu diperiksa', chip: 'warning', total: 130000, serviceId: 'svc-video' },
-    { id: '#MK-20405', title: 'Desain PPT Presentasi Kuliah', seller: 'Salsa Nabila', status: 'Menunggu pembayaran', chip: 'neutral', total: 85000, serviceId: 'svc-ppt' },
+    { id: '#MK-20418', title: 'Desain Logo & Identitas Brand Minimal', seller: 'Rina Ayu Lestari', status: 'Perlu diperiksa', chip: 'warning', total: 255000, serviceId: 'svc-logo', brief: 'Logo minimal untuk UKM Fotografi, warna biru dan putih, dengan ikon kamera sederhana.', revisionsLeft: 2, files: ['logo-final.png', 'logo-final.pdf', 'panduan-warna.pdf'], note: 'Ini versi final. File vektor ada di PDF.' },
+    { id: '#MK-20411', title: 'Edit Video Kegiatan Kampus & Reels', seller: 'Dimas Pratama', status: 'Dikerjakan', chip: 'brand', total: 130000, serviceId: 'svc-video', brief: 'Aftermovie acara himpunan durasi 2 menit format 9:16 dan 16:9.', revisionsLeft: 2, files: [], note: '' },
+    { id: '#MK-20405', title: 'Desain PPT Presentasi Kuliah & Pitch', seller: 'Salsa Nabila', status: 'Menunggu pembayaran', chip: 'neutral', total: 85000, serviceId: 'svc-ppt', brief: '12 slide pitch deck lomba technopreneurship.', revisionsLeft: 2, files: [], note: '' },
   ],
 
   providerOrders: [
@@ -182,7 +215,7 @@ window.MAKER_DATA = {
   chats: [
     {
       id: 'chat-rina',
-      name: 'Rina Ayu',
+      name: 'Rina Ayu Lestari',
       initials: 'RA',
       online: true,
       preview: 'Konsep awal sudah aku kirim ya!',
@@ -216,54 +249,15 @@ window.MAKER_DATA = {
     },
   ],
 
-  notifications: [
-    { title: 'Konsep awal #MK-20418 dikirim', time: '10 menit lalu', target: 'B11', unread: true },
-    { title: 'Pembayaran #MK-20418 ditahan aman', time: '2 hari lalu', target: 'B09', unread: false },
-    { title: 'Pesanan baru masuk: Template Feed Instagram', time: '3 hari lalu', target: 'D03', unread: false },
+  transactions: [
+    { date: '14 Nov', desc: 'Pesanan #MK-20418', status: 'Masuk', chip: 'success', amount: '+ Rp 245.000' },
+    { date: '10 Nov', desc: 'Penarikan ke BCA', status: 'Diproses', chip: 'warning', amount: '− Rp 500.000' },
+    { date: '6 Nov', desc: 'Pesanan #MK-20377', status: 'Masuk', chip: 'success', amount: '+ Rp 58.000' },
   ],
 
-  screens: [
-    { group: '01 · Awal & Akun', id: 'A01', name: 'Landing Page' },
-    { group: '01 · Awal & Akun', id: 'A02', name: 'Login' },
-    { group: '01 · Awal & Akun', id: 'A03', name: 'Registrasi' },
-    { group: '01 · Awal & Akun', id: 'A04', name: 'Verifikasi Akun' },
-    { group: '01 · Awal & Akun', id: 'A05', name: 'Lupa Kata Sandi' },
-    { group: '01 · Awal & Akun', id: 'A06', name: 'Reset Kata Sandi' },
-    { group: '02 · Pencari Jasa', id: 'B01', name: 'Eksplorasi Jasa' },
-    { group: '02 · Pencari Jasa', id: 'B02', name: 'Detail Jasa' },
-    { group: '02 · Pencari Jasa', id: 'B03', name: 'Profil Penyedia Jasa' },
-    { group: '02 · Pencari Jasa', id: 'B04', name: 'Checkout' },
-    { group: '02 · Pencari Jasa', id: 'B05', name: 'Metode Pembayaran' },
-    { group: '02 · Pencari Jasa', id: 'B06', name: 'Menunggu Pembayaran' },
-    { group: '02 · Pencari Jasa', id: 'B07', name: 'Pembayaran Berhasil' },
-    { group: '02 · Pencari Jasa', id: 'B08', name: 'Dashboard Pencari Jasa' },
-    { group: '02 · Pencari Jasa', id: 'B09', name: 'Detail Pesanan & Pembayaran' },
-    { group: '02 · Pencari Jasa', id: 'B10', name: 'Pesan' },
-    { group: '02 · Pencari Jasa', id: 'B11', name: 'Periksa Hasil' },
-    { group: '02 · Pencari Jasa', id: 'B12', name: 'Minta Revisi' },
-    { group: '02 · Pencari Jasa', id: 'B13', name: 'Konfirmasi Selesai' },
-    { group: '02 · Pencari Jasa', id: 'B14', name: 'Pesanan Selesai' },
-    { group: '02 · Pencari Jasa', id: 'B15', name: 'Beri Ulasan' },
-    { group: '02 · Pencari Jasa', id: 'B16', name: 'Posting Kebutuhan' },
-    { group: '03 · Kendala & Refund', id: 'C01', name: 'Pembayaran Gagal' },
-    { group: '03 · Kendala & Refund', id: 'C02', name: 'Pembayaran Kedaluwarsa' },
-    { group: '03 · Kendala & Refund', id: 'C03', name: 'Komplain & Pembatalan' },
-    { group: '03 · Kendala & Refund', id: 'C04', name: 'Pengembalian Dana' },
-    { group: '04 · Penyedia Jasa', id: 'D01', name: 'Dashboard Penyedia' },
-    { group: '04 · Penyedia Jasa', id: 'D02', name: 'Tambah & Edit Jasa' },
-    { group: '04 · Penyedia Jasa', id: 'D03', name: 'Pesanan Penyedia' },
-    { group: '04 · Penyedia Jasa', id: 'D04', name: 'Kirim Hasil' },
-    { group: '04 · Penyedia Jasa', id: 'D05', name: 'Pendapatan' },
-    { group: '04 · Penyedia Jasa', id: 'D06', name: 'Tarik Saldo' },
-    { group: '04 · Penyedia Jasa', id: 'D07', name: 'Status Pencairan' },
-    { group: '05 · Pengaturan & Khusus', id: 'E01', name: 'Pengaturan Akun' },
-    { group: '05 · Pengaturan & Khusus', id: 'E02', name: 'Pencarian Kosong' },
-    { group: '05 · Pengaturan & Khusus', id: 'E03', name: 'Pesanan Kosong' },
-    { group: '05 · Pengaturan & Khusus', id: 'E04', name: 'Gangguan Layanan' },
-    { group: '06 · Design System', id: 'F01', name: 'Komponen & Token' },
-    { group: '07 · Premium', id: 'G01', name: 'Paket Premium' },
-    { group: '07 · Premium', id: 'G02', name: 'Checkout Langganan' },
-    { group: '07 · Premium', id: 'G03', name: 'Boost Jasa' },
-    { group: '07 · Premium', id: 'G04', name: 'Kelola Premium' },
+  notifications: [
+    { title: 'Hasil pekerjaan #MK-20418 siap diperiksa', time: '10 menit lalu', target: 'B11', unread: true },
+    { title: 'Pembayaran #MK-20418 ditahan aman oleh MaKer', time: '2 hari lalu', target: 'B09', unread: false },
+    { title: 'Pesanan baru masuk: Template Feed Instagram', time: '3 hari lalu', target: 'D03', unread: false },
   ],
 };
