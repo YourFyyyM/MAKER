@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="wbg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDF7EE"/>
+      <stop offset="1" stop-color="#F7EBD7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#wbg)"/>
+  <circle cx="680" cy="110" r="130" fill="#B45309" fill-opacity="0.08"/>
+  <!-- Editorial Document Card -->
+  <rect x="140" y="76" width="520" height="448" rx="22" fill="#FFFFFF" stroke="#E8DCC8" stroke-width="2"/>
+  <rect x="184" y="120" width="96" height="26" rx="13" fill="#FDF1DC"/>
+  <rect x="198" y="129" width="68" height="8" rx="4" fill="#B45309"/>
+  <!-- Headline & Copy Lines -->
+  <rect x="184" y="168" width="380" height="24" rx="6" fill="#0F1B33"/>
+  <rect x="184" y="204" width="280" height="24" rx="6" fill="#0F1B33"/>
+  <rect x="184" y="256" width="432" height="12" rx="5" fill="#4A5878" fill-opacity="0.35"/>
+  <rect x="184" y="280" width="410" height="12" rx="5" fill="#4A5878" fill-opacity="0.35"/>
+  <rect x="184" y="304" width="360" height="12" rx="5" fill="#4A5878" fill-opacity="0.35"/>
+  <!-- Highlighted Proofread Correction -->
+  <rect x="184" y="344" width="432" height="64" rx="14" fill="#E3F6EE" stroke="#0D8A5F" stroke-opacity="0.35"/>
+  <circle cx="216" cy="376" r="14" fill="#0D8A5F"/>
+  <path d="M210 376l4 4 8-8" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="244" y="364" width="220" height="10" rx="5" fill="#0F1B33"/>
+  <rect x="244" y="382" width="310" height="9" rx="4.5" fill="#0D8A5F" fill-opacity="0.7"/>
+  <!-- Footer meta -->
+  <rect x="184" y="438" width="120" height="36" rx="10" fill="#2358E8"/>
+  <rect x="320" y="450" width="110" height="12" rx="6" fill="#CBD5E1"/>
+</svg>
